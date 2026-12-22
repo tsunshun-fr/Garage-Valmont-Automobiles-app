@@ -9,8 +9,8 @@ Page d'accueil servie par Nginx, avec une base PostgreSQL, via Docker Compose.
 ## Installation
 1. Cloner le dépôt :
    ```bash
-   git clone URL_DU_DEPOT
-   cd NOM_DU_DOSSIER
+   git clone https://github.com/tsunshun-fr/Garage-Valmont-Automobiles-app
+   cd Garage-Valmont-Automobiles-app
    ```
 2. Copier le fichier d'environnement, puis renseigner ses valeurs dans `.env` :
    ```bash
